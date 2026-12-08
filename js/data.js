@@ -1,92 +1,90 @@
 // AISlime — Auto-generated news data
-// Generated: 2026-12-08T01:24:53.833994+00:00
+// Generated: 2026-12-08T17:45:36.171617+00:00
 const NEWS_DATA = [
   { day: '2026-12-08', items: [
     {
-      id: 3933,
-      zh: { title: '[arXiv] Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality', desc: 'Recent work suggests that some language-model representations are especially accessible for verbal r' },
-      ja: { title: '[arXiv] Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality', desc: 'Recent work suggests that some language-model representations are especially accessible for verbal r' },
-      en: { title: '[arXiv] Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality', desc: 'Recent work suggests that some language-model representations are especially accessible for verbal r' },
-      source: 'arXiv', time: '01:24', heat: 74,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.07921v1'
+      id: 4719,
+      zh: { title: 'Anthropic makes first payment in record £1.1B settlement', desc: '' },
+      ja: { title: 'Anthropic makes first payment in record £1.1B settlement', desc: '' },
+      en: { title: 'Anthropic makes first payment in record £1.1B settlement', desc: '' },
+      source: 'HN (girish_r)', time: '15:34', heat: 91,
+      tags: ["model", "product"], url: 'https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html'
     },
     {
-      id: 2530,
-      zh: { title: '[arXiv] Sparse Autoencoder Features Causally Influence Active-Site Token Predictions', desc: 'Protein language models (PLMs) encode rich functional information, yet how this information is organ' },
-      ja: { title: '[arXiv] Sparse Autoencoder Features Causally Influence Active-Site Token Predictions', desc: 'Protein language models (PLMs) encode rich functional information, yet how this information is organ' },
-      en: { title: '[arXiv] Sparse Autoencoder Features Causally Influence Active-Site Token Predictions', desc: 'Protein language models (PLMs) encode rich functional information, yet how this information is organ' },
-      source: 'arXiv', time: '01:24', heat: 76,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.07896v1'
+      id: 9844,
+      zh: { title: 'Neural Deformable Optimizer: a learned iterative solver for cloth simulation', desc: '' },
+      ja: { title: 'Neural Deformable Optimizer: a learned iterative solver for cloth simulation', desc: '' },
+      en: { title: 'Neural Deformable Optimizer: a learned iterative solver for cloth simulation', desc: '' },
+      source: 'HN (lnyan)', time: '02:03', heat: 95,
+      tags: ["model", "product"], url: 'https://zhoujingyu.com/nedo/'
     },
     {
-      id: 9301,
-      zh: { title: '[arXiv] Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM', desc: 'Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse the' },
-      ja: { title: '[arXiv] Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM', desc: 'Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse the' },
-      en: { title: '[arXiv] Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM', desc: 'Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse the' },
-      source: 'arXiv', time: '01:24', heat: 72,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.07857v1'
+      id: 9220,
+      zh: { title: '[arXiv] Imitation Imports a Teacher\'s Mistakes; Selection Entrenches the Student\'s Own', desc: 'When one model learns from another, what crosses between them? Correct answers cannot say, because a' },
+      ja: { title: '[arXiv] Imitation Imports a Teacher\'s Mistakes; Selection Entrenches the Student\'s Own', desc: 'When one model learns from another, what crosses between them? Correct answers cannot say, because a' },
+      en: { title: '[arXiv] Imitation Imports a Teacher\'s Mistakes; Selection Entrenches the Student\'s Own', desc: 'When one model learns from another, what crosses between them? Correct answers cannot say, because a' },
+      source: 'arXiv', time: '17:45', heat: 78,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.11691v1'
     },
     {
-      id: 5883,
-      zh: { title: '[arXiv] Beyond Query Resampling: Reference-Pool Intervals for System Differences under LLM Relevance Judgmen', desc: 'Retrieval evaluations compare systems with one or a few LLM relevance judges, yet intervals that res' },
-      ja: { title: '[arXiv] Beyond Query Resampling: Reference-Pool Intervals for System Differences under LLM Relevance Judgmen', desc: 'Retrieval evaluations compare systems with one or a few LLM relevance judges, yet intervals that res' },
-      en: { title: '[arXiv] Beyond Query Resampling: Reference-Pool Intervals for System Differences under LLM Relevance Judgmen', desc: 'Retrieval evaluations compare systems with one or a few LLM relevance judges, yet intervals that res' },
-      source: 'arXiv', time: '01:24', heat: 82,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.07802v1'
+      id: 4157,
+      zh: { title: '[arXiv] MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding', desc: 'Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that dete' },
+      ja: { title: '[arXiv] MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding', desc: 'Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that dete' },
+      en: { title: '[arXiv] MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding', desc: 'Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that dete' },
+      source: 'arXiv', time: '17:45', heat: 68,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.11687v1'
     },
     {
-      id: 8270,
-      zh: { title: '[arXiv] When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction', desc: 'Existing evaluations of computer-use agents (CUAs) largely rely on predefined benchmark tasks and en' },
-      ja: { title: '[arXiv] When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction', desc: 'Existing evaluations of computer-use agents (CUAs) largely rely on predefined benchmark tasks and en' },
-      en: { title: '[arXiv] When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction', desc: 'Existing evaluations of computer-use agents (CUAs) largely rely on predefined benchmark tasks and en' },
-      source: 'arXiv', time: '01:24', heat: 80,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.07780v1'
+      id: 5547,
+      zh: { title: '[arXiv] HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models', desc: 'Beyond scaling individual model capacity, we investigate scaling intelligence through learned organi' },
+      ja: { title: '[arXiv] HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models', desc: 'Beyond scaling individual model capacity, we investigate scaling intelligence through learned organi' },
+      en: { title: '[arXiv] HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models', desc: 'Beyond scaling individual model capacity, we investigate scaling intelligence through learned organi' },
+      source: 'arXiv', time: '17:45', heat: 80,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.11675v1'
+    },
+    {
+      id: 2098,
+      zh: { title: '[arXiv] SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting T', desc: 'SindhiLLM adapts TinyLlama-1.1B to Sindhi through continued pretraining, or CPT, on text from 3.91 m' },
+      ja: { title: '[arXiv] SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting T', desc: 'SindhiLLM adapts TinyLlama-1.1B to Sindhi through continued pretraining, or CPT, on text from 3.91 m' },
+      en: { title: '[arXiv] SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting T', desc: 'SindhiLLM adapts TinyLlama-1.1B to Sindhi through continued pretraining, or CPT, on text from 3.91 m' },
+      source: 'arXiv', time: '17:45', heat: 67,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.11651v1'
+    },
+    {
+      id: 2042,
+      zh: { title: '[arXiv] Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR', desc: 'Group-relative RLVR methods such as GRPO and Dr.GRPO broadcast a single scalar sequence advantage un' },
+      ja: { title: '[arXiv] Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR', desc: 'Group-relative RLVR methods such as GRPO and Dr.GRPO broadcast a single scalar sequence advantage un' },
+      en: { title: '[arXiv] Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR', desc: 'Group-relative RLVR methods such as GRPO and Dr.GRPO broadcast a single scalar sequence advantage un' },
+      source: 'arXiv', time: '17:45', heat: 85,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.11646v1'
     },
   ]},
   { day: '2026-12-07', items: [
     {
-      id: 7262,
+      id: 8282,
+      zh: { title: 'Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures', desc: '' },
+      ja: { title: 'Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures', desc: '' },
+      en: { title: 'Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures', desc: '' },
+      source: 'HN (magoghm)', time: '23:34', heat: 95,
+      tags: ["model", "product"], url: 'https://twitter.com/__alpoge__/status/2130080183470411888'
+    },
+    {
+      id: 3724,
       zh: { title: 'Ask HN: Is AI "Skill" Irrelevant?', desc: '' },
       ja: { title: 'Ask HN: Is AI "Skill" Irrelevant?', desc: '' },
       en: { title: 'Ask HN: Is AI "Skill" Irrelevant?', desc: '' },
       source: 'HN (nonethewiser)', time: '15:39', heat: 95,
       tags: ["model", "product"], url: 'https://news.ycombinator.com/item?id=50796504'
     },
-    {
-      id: 6194,
-      zh: { title: 'Critical Vulnerability Chain in TeamViewer Clients', desc: '' },
-      ja: { title: 'Critical Vulnerability Chain in TeamViewer Clients', desc: '' },
-      en: { title: 'Critical Vulnerability Chain in TeamViewer Clients', desc: '' },
-      source: 'HN (gaybees)', time: '11:35', heat: 95,
-      tags: ["model", "product"], url: 'https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/'
-    },
-    {
-      id: 6117,
-      zh: { title: 'Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures', desc: '' },
-      ja: { title: 'Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures', desc: '' },
-      en: { title: 'Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures', desc: '' },
-      source: 'HN (magoghm)', time: '23:34', heat: 81,
-      tags: ["model", "product"], url: 'https://twitter.com/__alpoge__/status/2130080183470411888'
-    },
-  ]},
-  { day: '2026-12-06', items: [
-    {
-      id: 6990,
-      zh: { title: 'OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o', desc: '' },
-      ja: { title: 'OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o', desc: '' },
-      en: { title: 'OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o', desc: '' },
-      source: 'HN (luu)', time: '00:55', heat: 95,
-      tags: ["model", "product"], url: 'https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d'
-    },
   ]},
   { day: '2026-12-05', items: [
     {
-      id: 6930,
-      zh: { title: 'Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)', desc: '' },
-      ja: { title: 'Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)', desc: '' },
-      en: { title: 'Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)', desc: '' },
-      source: 'HN (lemonmint)', time: '15:20', heat: 77,
-      tags: ["model", "product"], url: 'https://github.com/gfire-sigs/gvx'
+      id: 7110,
+      zh: { title: 'Trust no single read: repairing 40-year-old Apple II floppies by majority vote', desc: '' },
+      ja: { title: 'Trust no single read: repairing 40-year-old Apple II floppies by majority vote', desc: '' },
+      en: { title: 'Trust no single read: repairing 40-year-old Apple II floppies by majority vote', desc: '' },
+      source: 'HN (mheilemann)', time: '22:10', heat: 76,
+      tags: ["model", "product"], url: 'https://norsewanderer.com/blog/BlogDSK7.html'
     },
   ]},
 ];
