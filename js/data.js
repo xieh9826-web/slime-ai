@@ -1,88 +1,90 @@
 // AISlime — Auto-generated news data
-// Generated: 2026-12-12T05:15:54.832719+00:00
+// Generated: 2026-12-12T21:41:11.417868+00:00
 const NEWS_DATA = [
   { day: '2026-12-12', items: [
     {
-      id: 7491,
-      zh: { title: 'Show HN: AI Era: an open timeline of artificial intelligence since 1700', desc: '' },
-      ja: { title: 'Show HN: AI Era: an open timeline of artificial intelligence since 1700', desc: '' },
-      en: { title: 'Show HN: AI Era: an open timeline of artificial intelligence since 1700', desc: '' },
-      source: 'HN (baursha)', time: '01:34', heat: 64,
-      tags: ["model", "product"], url: 'https://eraofai.org/'
+      id: 3274,
+      zh: { title: 'Search smuggling: AI rigs its research to prove its point', desc: '' },
+      ja: { title: 'Search smuggling: AI rigs its research to prove its point', desc: '' },
+      en: { title: 'Search smuggling: AI rigs its research to prove its point', desc: '' },
+      source: 'HN (LatentFox)', time: '06:09', heat: 95,
+      tags: ["model", "product"], url: 'https://www.danshapiro.com/blog/2026/12/search-smuggling/'
     },
     {
-      id: 9136,
+      id: 3493,
+      zh: { title: 'Show HN: Fixing IKEA\'s locked air monitor by writing to its sensor\'s I²C bus', desc: '' },
+      ja: { title: 'Show HN: Fixing IKEA\'s locked air monitor by writing to its sensor\'s I²C bus', desc: '' },
+      en: { title: 'Show HN: Fixing IKEA\'s locked air monitor by writing to its sensor\'s I²C bus', desc: '' },
+      source: 'HN (tuct)', time: '18:35', heat: 58,
+      tags: ["model", "product"], url: 'https://github.com/tuct/alpstuga-esphome'
+    },
+    {
+      id: 5344,
       zh: { title: '[arXiv] On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models', desc: 'On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by d' },
       ja: { title: '[arXiv] On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models', desc: 'On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by d' },
       en: { title: '[arXiv] On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models', desc: 'On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by d' },
-      source: 'arXiv', time: '05:15', heat: 65,
+      source: 'arXiv', time: '21:41', heat: 70,
       tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.17319v1'
     },
     {
-      id: 3214,
+      id: 2128,
       zh: { title: '[arXiv] Intervened partial replay for multi-turn agent trajectory repair', desc: 'The growing presence of AI agents in real-world applications is contrasted by their very limited rel' },
       ja: { title: '[arXiv] Intervened partial replay for multi-turn agent trajectory repair', desc: 'The growing presence of AI agents in real-world applications is contrasted by their very limited rel' },
       en: { title: '[arXiv] Intervened partial replay for multi-turn agent trajectory repair', desc: 'The growing presence of AI agents in real-world applications is contrasted by their very limited rel' },
-      source: 'arXiv', time: '05:15', heat: 73,
+      source: 'arXiv', time: '21:41', heat: 72,
       tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.17271v1'
     },
     {
-      id: 6377,
+      id: 9770,
       zh: { title: '[arXiv] Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Id', desc: 'This paper describes the Axiom team\'s system submission for Task 3 - mReDDIT at the HASOC 2026 share' },
       ja: { title: '[arXiv] Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Id', desc: 'This paper describes the Axiom team\'s system submission for Task 3 - mReDDIT at the HASOC 2026 share' },
       en: { title: '[arXiv] Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Id', desc: 'This paper describes the Axiom team\'s system submission for Task 3 - mReDDIT at the HASOC 2026 share' },
-      source: 'arXiv', time: '05:15', heat: 74,
+      source: 'arXiv', time: '21:41', heat: 83,
       tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.17253v1'
     },
     {
-      id: 1708,
+      id: 3994,
       zh: { title: '[arXiv] Finding and Reading the Right Evidence: Choquet Fusion and Question-Gated Evidence Spotlighting for ', desc: 'We describe our solution to the IEEE CIS challenge on domain-specific question answering, where ever' },
       ja: { title: '[arXiv] Finding and Reading the Right Evidence: Choquet Fusion and Question-Gated Evidence Spotlighting for ', desc: 'We describe our solution to the IEEE CIS challenge on domain-specific question answering, where ever' },
       en: { title: '[arXiv] Finding and Reading the Right Evidence: Choquet Fusion and Question-Gated Evidence Spotlighting for ', desc: 'We describe our solution to the IEEE CIS challenge on domain-specific question answering, where ever' },
-      source: 'arXiv', time: '05:15', heat: 65,
+      source: 'arXiv', time: '21:41', heat: 84,
       tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.17191v1'
     },
     {
-      id: 4168,
+      id: 8351,
       zh: { title: '[arXiv] ASSAY: Testing Harness Edits Where the Agent Fails', desc: 'Automatic harness evolution improves LLM agents by editing the prompts, tools, memory, and control l' },
       ja: { title: '[arXiv] ASSAY: Testing Harness Edits Where the Agent Fails', desc: 'Automatic harness evolution improves LLM agents by editing the prompts, tools, memory, and control l' },
       en: { title: '[arXiv] ASSAY: Testing Harness Edits Where the Agent Fails', desc: 'Automatic harness evolution improves LLM agents by editing the prompts, tools, memory, and control l' },
-      source: 'arXiv', time: '05:15', heat: 82,
+      source: 'arXiv', time: '21:41', heat: 69,
       tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.17171v1'
     },
   ]},
   { day: '2026-12-11', items: [
     {
-      id: 9274,
-      zh: { title: 'GPT-6.3 Astra', desc: '' },
-      ja: { title: 'GPT-6.3 Astra', desc: '' },
-      en: { title: 'GPT-6.3 Astra', desc: '' },
-      source: 'HN (sfkgtbor)', time: '18:57', heat: 95,
-      tags: ["model", "product"], url: 'https://openai.com/index/introducing-gpt-6-3-astra/'
+      id: 5043,
+      zh: { title: 'Ask HN: Why doesn\'t Anthropic ship a software factory?', desc: '' },
+      ja: { title: 'Ask HN: Why doesn\'t Anthropic ship a software factory?', desc: '' },
+      en: { title: 'Ask HN: Why doesn\'t Anthropic ship a software factory?', desc: '' },
+      source: 'HN (memjay)', time: '22:04', heat: 84,
+      tags: ["model", "product"], url: 'https://news.ycombinator.com/item?id=50859956'
+    },
+  ]},
+  { day: '2026-12-10', items: [
+    {
+      id: 5252,
+      zh: { title: 'A Brain Tumor Patient\'s Journey', desc: '' },
+      ja: { title: 'A Brain Tumor Patient\'s Journey', desc: '' },
+      en: { title: 'A Brain Tumor Patient\'s Journey', desc: '' },
+      source: 'HN (sebg)', time: '19:07', heat: 63,
+      tags: ["model", "product"], url: 'https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/'
     },
     {
-      id: 6200,
-      zh: { title: 'TensorFlow Enters Maintenance Mode', desc: '' },
-      ja: { title: 'TensorFlow Enters Maintenance Mode', desc: '' },
-      en: { title: 'TensorFlow Enters Maintenance Mode', desc: '' },
-      source: 'HN (bear_with_me)', time: '23:26', heat: 76,
-      tags: ["model", "product"], url: 'https://developers.googleblog.com/whats-new-in-tensorflow-222/'
-    },
-    {
-      id: 1028,
-      zh: { title: 'GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task', desc: '' },
-      ja: { title: 'GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task', desc: '' },
-      en: { title: 'GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task', desc: '' },
-      source: 'HN (waximabbax)', time: '21:12', heat: 95,
-      tags: ["model", "product"], url: 'https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence'
-    },
-    {
-      id: 9350,
-      zh: { title: 'Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning', desc: '' },
-      ja: { title: 'Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning', desc: '' },
-      en: { title: 'Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning', desc: '' },
-      source: 'HN (mrkn1)', time: '17:12', heat: 95,
-      tags: ["model", "product"], url: 'https://arxiv.org/abs/2509.24372'
+      id: 3408,
+      zh: { title: 'At the Mountains of Madness', desc: '' },
+      ja: { title: 'At the Mountains of Madness', desc: '' },
+      en: { title: 'At the Mountains of Madness', desc: '' },
+      source: 'HN (jcbhmr)', time: '04:33', heat: 52,
+      tags: ["model", "product"], url: 'https://antithesis.com/blog/madness/'
     },
   ]},
 ];
