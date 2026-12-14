@@ -1,42 +1,50 @@
 // AISlime — Auto-generated news data
-// Generated: 2026-12-13T11:58:00.751637+00:00
+// Generated: 2026-12-14T03:39:33.379915+00:00
 const NEWS_DATA = [
+  { day: '2026-12-14', items: [
+    {
+      id: 4106,
+      zh: { title: 'Young viewers are losing interest in AI-made content', desc: '' },
+      ja: { title: 'Young viewers are losing interest in AI-made content', desc: '' },
+      en: { title: 'Young viewers are losing interest in AI-made content', desc: '' },
+      source: 'HN (randycupertino)', time: '01:37', heat: 95,
+      tags: ["model", "product"], url: 'https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/'
+    },
+    {
+      id: 7582,
+      zh: { title: 'At 17, Hannah Cairo Solved a Major Math Mystery (2025)', desc: '' },
+      ja: { title: 'At 17, Hannah Cairo Solved a Major Math Mystery (2025)', desc: '' },
+      en: { title: 'At 17, Hannah Cairo Solved a Major Math Mystery (2025)', desc: '' },
+      source: 'HN (Anon84)', time: '01:18', heat: 67,
+      tags: ["model", "product"], url: 'https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/'
+    },
+  ]},
   { day: '2026-12-13', items: [
     {
-      id: 2803,
-      zh: { title: 'Seagate has sold out all of next years HDD supply, raising prices to test demand', desc: '' },
-      ja: { title: 'Seagate has sold out all of next years HDD supply, raising prices to test demand', desc: '' },
-      en: { title: 'Seagate has sold out all of next years HDD supply, raising prices to test demand', desc: '' },
-      source: 'HN (haunter)', time: '01:05', heat: 95,
-      tags: ["model", "product"], url: 'https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage'
+      id: 3229,
+      zh: { title: 'Bild AI (YC W25) Is a Founding Product Engineer', desc: '' },
+      ja: { title: 'Bild AI (YC W25) Is a Founding Product Engineer', desc: '' },
+      en: { title: 'Bild AI (YC W25) Is a Founding Product Engineer', desc: '' },
+      source: 'HN (rooppal)', time: '21:00', heat: 50,
+      tags: ["model", "product"], url: 'https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036'
+    },
+    {
+      id: 9160,
+      zh: { title: 'AI is writing the equivalent of the public internet every 15 days', desc: '' },
+      ja: { title: 'AI is writing the equivalent of the public internet every 15 days', desc: '' },
+      en: { title: 'AI is writing the equivalent of the public internet every 15 days', desc: '' },
+      source: 'HN (theanonymousone)', time: '19:06', heat: 95,
+      tags: ["model", "product"], url: 'https://www.sid.ai/research/llm-output-vs-human-text'
     },
   ]},
   { day: '2026-12-12', items: [
     {
-      id: 4073,
-      zh: { title: 'Show HN: Fixing IKEA\'s locked air monitor by writing to its sensor\'s I²C bus', desc: '' },
-      ja: { title: 'Show HN: Fixing IKEA\'s locked air monitor by writing to its sensor\'s I²C bus', desc: '' },
-      en: { title: 'Show HN: Fixing IKEA\'s locked air monitor by writing to its sensor\'s I²C bus', desc: '' },
-      source: 'HN (tuct)', time: '18:35', heat: 95,
-      tags: ["model", "product"], url: 'https://github.com/tuct/alpstuga-esphome'
-    },
-    {
-      id: 2452,
-      zh: { title: 'Algebraic Independence of Odd Zeta Values [pdf]', desc: '' },
-      ja: { title: 'Algebraic Independence of Odd Zeta Values [pdf]', desc: '' },
-      en: { title: 'Algebraic Independence of Odd Zeta Values [pdf]', desc: '' },
-      source: 'HN (scuppernong)', time: '22:26', heat: 83,
-      tags: ["model", "product"], url: 'https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf'
-    },
-  ]},
-  { day: '2026-12-10', items: [
-    {
-      id: 5397,
-      zh: { title: 'A Brain Tumor Patient\'s Journey', desc: '' },
-      ja: { title: 'A Brain Tumor Patient\'s Journey', desc: '' },
-      en: { title: 'A Brain Tumor Patient\'s Journey', desc: '' },
-      source: 'HN (sebg)', time: '19:07', heat: 95,
-      tags: ["model", "product"], url: 'https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/'
+      id: 5592,
+      zh: { title: 'AI agent cracks HDMI\'s HDCP 2.x encryption with keys from 303 monitors', desc: '' },
+      ja: { title: 'AI agent cracks HDMI\'s HDCP 2.x encryption with keys from 303 monitors', desc: '' },
+      en: { title: 'AI agent cracks HDMI\'s HDCP 2.x encryption with keys from 303 monitors', desc: '' },
+      source: 'HN (xnx)', time: '21:18', heat: 95,
+      tags: ["model", "product"], url: 'https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/'
     },
   ]},
 ];
