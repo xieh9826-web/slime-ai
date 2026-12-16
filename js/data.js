@@ -1,88 +1,88 @@
 // AISlime — Auto-generated news data
-// Generated: 2026-12-15T00:45:26.270234+00:00
+// Generated: 2026-12-16T01:57:53.370370+00:00
 const NEWS_DATA = [
-  { day: '2026-12-15', items: [
+  { day: '2026-12-16', items: [
     {
-      id: 4528,
-      zh: { title: 'Verification of the Alpöge–Anonymous–Claude Lean Proofs', desc: '' },
-      ja: { title: 'Verification of the Alpöge–Anonymous–Claude Lean Proofs', desc: '' },
-      en: { title: 'Verification of the Alpöge–Anonymous–Claude Lean Proofs', desc: '' },
-      source: 'HN (slopinthebag)', time: '00:05', heat: 54,
-      tags: ["model", "product"], url: 'https://math.mit.edu/~drew/alpoge-anon-claude/index.html'
+      id: 4139,
+      zh: { title: 'Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out', desc: '' },
+      ja: { title: 'Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out', desc: '' },
+      en: { title: 'Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out', desc: '' },
+      source: 'HN (jonbaer)', time: '01:02', heat: 59,
+      tags: ["model", "product"], url: 'https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/'
     },
     {
-      id: 4690,
-      zh: { title: '[arXiv] Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges', desc: 'This tutorial provides a structured introduction to agentic systems and a critical overview of recen' },
-      ja: { title: '[arXiv] Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges', desc: 'This tutorial provides a structured introduction to agentic systems and a critical overview of recen' },
-      en: { title: '[arXiv] Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges', desc: 'This tutorial provides a structured introduction to agentic systems and a critical overview of recen' },
-      source: 'arXiv', time: '00:45', heat: 67,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.18915v1'
+      id: 6798,
+      zh: { title: '[arXiv] AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots', desc: 'Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene ' },
+      ja: { title: '[arXiv] AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots', desc: 'Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene ' },
+      en: { title: '[arXiv] AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots', desc: 'Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene ' },
+      source: 'arXiv', time: '01:57', heat: 68,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.22959v1'
     },
     {
-      id: 3500,
-      zh: { title: '[arXiv] Beyond Single-Turn Safety: Evaluating Privacy and Documentation Boundaries in Multi-Turn Clinical AI', desc: 'Language models are increasingly considered for internal healthcare work such as documentation, care' },
-      ja: { title: '[arXiv] Beyond Single-Turn Safety: Evaluating Privacy and Documentation Boundaries in Multi-Turn Clinical AI', desc: 'Language models are increasingly considered for internal healthcare work such as documentation, care' },
-      en: { title: '[arXiv] Beyond Single-Turn Safety: Evaluating Privacy and Documentation Boundaries in Multi-Turn Clinical AI', desc: 'Language models are increasingly considered for internal healthcare work such as documentation, care' },
-      source: 'arXiv', time: '00:45', heat: 69,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.18852v1'
+      id: 9009,
+      zh: { title: '[arXiv] Silent Completion: What Language Models Do with Unstated Physical Premises', desc: 'Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a unifo' },
+      ja: { title: '[arXiv] Silent Completion: What Language Models Do with Unstated Physical Premises', desc: 'Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a unifo' },
+      en: { title: '[arXiv] Silent Completion: What Language Models Do with Unstated Physical Premises', desc: 'Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a unifo' },
+      source: 'arXiv', time: '01:57', heat: 70,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.22952v1'
     },
     {
-      id: 4447,
-      zh: { title: '[arXiv] CoreEnt: Semantic Coreset Construction for Entity Summarization in Knowledge Graphs', desc: 'Knowledge graphs consist of many connected facts related to entities from the real world. It is hard' },
-      ja: { title: '[arXiv] CoreEnt: Semantic Coreset Construction for Entity Summarization in Knowledge Graphs', desc: 'Knowledge graphs consist of many connected facts related to entities from the real world. It is hard' },
-      en: { title: '[arXiv] CoreEnt: Semantic Coreset Construction for Entity Summarization in Knowledge Graphs', desc: 'Knowledge graphs consist of many connected facts related to entities from the real world. It is hard' },
-      source: 'arXiv', time: '00:45', heat: 83,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.18838v1'
+      id: 9616,
+      zh: { title: '[arXiv] The Metacognitive Anatomy of Multi-Turn Failures in LLMs', desc: 'Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue t' },
+      ja: { title: '[arXiv] The Metacognitive Anatomy of Multi-Turn Failures in LLMs', desc: 'Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue t' },
+      en: { title: '[arXiv] The Metacognitive Anatomy of Multi-Turn Failures in LLMs', desc: 'Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue t' },
+      source: 'arXiv', time: '01:57', heat: 66,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.22939v1'
     },
     {
-      id: 7356,
-      zh: { title: '[arXiv] Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation', desc: 'Leakage-only success rates do not distinguish sharing a less detailed version of the requested infor' },
-      ja: { title: '[arXiv] Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation', desc: 'Leakage-only success rates do not distinguish sharing a less detailed version of the requested infor' },
-      en: { title: '[arXiv] Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation', desc: 'Leakage-only success rates do not distinguish sharing a less detailed version of the requested infor' },
-      source: 'arXiv', time: '00:45', heat: 79,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.18837v1'
+      id: 8064,
+      zh: { title: '[arXiv] From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo', desc: 'Despite growing progress in automating different aspects of language model development, the broader ' },
+      ja: { title: '[arXiv] From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo', desc: 'Despite growing progress in automating different aspects of language model development, the broader ' },
+      en: { title: '[arXiv] From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo', desc: 'Despite growing progress in automating different aspects of language model development, the broader ' },
+      source: 'arXiv', time: '01:57', heat: 73,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.22933v1'
     },
     {
-      id: 8304,
-      zh: { title: '[arXiv] RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recur', desc: 'Whether an artificial intelligence (AI) system can learn from its own research experience to become ' },
-      ja: { title: '[arXiv] RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recur', desc: 'Whether an artificial intelligence (AI) system can learn from its own research experience to become ' },
-      en: { title: '[arXiv] RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recur', desc: 'Whether an artificial intelligence (AI) system can learn from its own research experience to become ' },
-      source: 'arXiv', time: '00:45', heat: 71,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.18769v1'
+      id: 3397,
+      zh: { title: '[arXiv] PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs', desc: 'Personal preferences shape real-world decisions through rich structures, including composition, prio' },
+      ja: { title: '[arXiv] PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs', desc: 'Personal preferences shape real-world decisions through rich structures, including composition, prio' },
+      en: { title: '[arXiv] PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs', desc: 'Personal preferences shape real-world decisions through rich structures, including composition, prio' },
+      source: 'arXiv', time: '01:57', heat: 76,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.22794v1'
     },
   ]},
-  { day: '2026-12-14', items: [
+  { day: '2026-12-15', items: [
     {
-      id: 6139,
-      zh: { title: 'Gemini Agent', desc: '' },
-      ja: { title: 'Gemini Agent', desc: '' },
-      en: { title: 'Gemini Agent', desc: '' },
-      source: 'HN (asdfologist)', time: '17:12', heat: 95,
-      tags: ["model", "product"], url: 'https://gemini.google/overview/agent/'
+      id: 1233,
+      zh: { title: 'Gemini Decision 2', desc: '' },
+      ja: { title: 'Gemini Decision 2', desc: '' },
+      en: { title: 'Gemini Decision 2', desc: '' },
+      source: 'HN (ravenical)', time: '22:07', heat: 95,
+      tags: ["model", "product"], url: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/'
     },
     {
-      id: 8166,
-      zh: { title: 'LLM Memory Calculator', desc: '' },
-      ja: { title: 'LLM Memory Calculator', desc: '' },
-      en: { title: 'LLM Memory Calculator', desc: '' },
-      source: 'HN (sonabinu)', time: '16:01', heat: 61,
-      tags: ["model", "product"], url: 'https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/'
+      id: 7212,
+      zh: { title: 'Go Contributions in the LLM Era', desc: '' },
+      ja: { title: 'Go Contributions in the LLM Era', desc: '' },
+      en: { title: 'Go Contributions in the LLM Era', desc: '' },
+      source: 'HN (technics256)', time: '14:53', heat: 95,
+      tags: ["model", "product"], url: 'https://go.dev/blog/llm-era'
     },
     {
-      id: 1596,
-      zh: { title: 'Show HN: Grad – open-source post-training stack for developers', desc: '' },
-      ja: { title: 'Show HN: Grad – open-source post-training stack for developers', desc: '' },
-      en: { title: 'Show HN: Grad – open-source post-training stack for developers', desc: '' },
-      source: 'HN (james_impliu)', time: '17:25', heat: 95,
-      tags: ["model", "product"], url: 'https://github.com/gradiated/grad'
+      id: 4426,
+      zh: { title: 'AI was cheap until we couldn\'t work without it', desc: '' },
+      ja: { title: 'AI was cheap until we couldn\'t work without it', desc: '' },
+      en: { title: 'AI was cheap until we couldn\'t work without it', desc: '' },
+      source: 'HN (syntheticheart)', time: '21:57', heat: 83,
+      tags: ["model", "product"], url: 'https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/'
     },
     {
-      id: 7550,
-      zh: { title: 'Ask HN: How do you deal with AI anxiety?', desc: '' },
-      ja: { title: 'Ask HN: How do you deal with AI anxiety?', desc: '' },
-      en: { title: 'Ask HN: How do you deal with AI anxiety?', desc: '' },
-      source: 'HN (JacquesLRB)', time: '14:50', heat: 95,
-      tags: ["model", "product"], url: 'https://news.ycombinator.com/item?id=50890747'
+      id: 2773,
+      zh: { title: 'The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB', desc: '' },
+      ja: { title: 'The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB', desc: '' },
+      en: { title: 'The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB', desc: '' },
+      source: 'HN (jo3_l)', time: '16:19', heat: 95,
+      tags: ["model", "product"], url: 'https://jo3-l.dev/posts/chonky-sdk/'
     },
   ]},
 ];
