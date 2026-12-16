@@ -1,88 +1,86 @@
 // AISlime — Auto-generated news data
-// Generated: 2026-12-16T01:57:53.370370+00:00
+// Generated: 2026-12-16T16:46:13.793536+00:00
 const NEWS_DATA = [
   { day: '2026-12-16', items: [
     {
-      id: 4139,
-      zh: { title: 'Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out', desc: '' },
-      ja: { title: 'Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out', desc: '' },
-      en: { title: 'Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out', desc: '' },
-      source: 'HN (jonbaer)', time: '01:02', heat: 59,
-      tags: ["model", "product"], url: 'https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/'
+      id: 8091,
+      zh: { title: 'Gemini Titanium', desc: '' },
+      ja: { title: 'Gemini Titanium', desc: '' },
+      en: { title: 'Gemini Titanium', desc: '' },
+      source: 'HN (acossta)', time: '16:03', heat: 95,
+      tags: ["model", "product"], url: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/'
     },
     {
-      id: 6798,
-      zh: { title: '[arXiv] AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots', desc: 'Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene ' },
-      ja: { title: '[arXiv] AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots', desc: 'Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene ' },
-      en: { title: '[arXiv] AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots', desc: 'Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene ' },
-      source: 'arXiv', time: '01:57', heat: 68,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.22959v1'
+      id: 2712,
+      zh: { title: 'Opensky – The best open-source alternative to OpenAI Skydive', desc: '' },
+      ja: { title: 'Opensky – The best open-source alternative to OpenAI Skydive', desc: '' },
+      en: { title: 'Opensky – The best open-source alternative to OpenAI Skydive', desc: '' },
+      source: 'HN (alfanick)', time: '15:19', heat: 95,
+      tags: ["model", "product"], url: 'https://github.com/saadkamal/opensky'
     },
     {
-      id: 9009,
-      zh: { title: '[arXiv] Silent Completion: What Language Models Do with Unstated Physical Premises', desc: 'Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a unifo' },
-      ja: { title: '[arXiv] Silent Completion: What Language Models Do with Unstated Physical Premises', desc: 'Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a unifo' },
-      en: { title: '[arXiv] Silent Completion: What Language Models Do with Unstated Physical Premises', desc: 'Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a unifo' },
-      source: 'arXiv', time: '01:57', heat: 70,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.22952v1'
+      id: 2559,
+      zh: { title: 'Allstate has been attacked almost continuously by AI tools', desc: '' },
+      ja: { title: 'Allstate has been attacked almost continuously by AI tools', desc: '' },
+      en: { title: 'Allstate has been attacked almost continuously by AI tools', desc: '' },
+      source: 'HN (deroe)', time: '16:22', heat: 55,
+      tags: ["model", "product"], url: 'https://www.allstate.com/serviceupdate'
     },
     {
-      id: 9616,
-      zh: { title: '[arXiv] The Metacognitive Anatomy of Multi-Turn Failures in LLMs', desc: 'Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue t' },
-      ja: { title: '[arXiv] The Metacognitive Anatomy of Multi-Turn Failures in LLMs', desc: 'Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue t' },
-      en: { title: '[arXiv] The Metacognitive Anatomy of Multi-Turn Failures in LLMs', desc: 'Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue t' },
-      source: 'arXiv', time: '01:57', heat: 66,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.22939v1'
+      id: 9917,
+      zh: { title: 'Google to pay $1B, let schools opt out of AI mode in FTC settlement', desc: '' },
+      ja: { title: 'Google to pay $1B, let schools opt out of AI mode in FTC settlement', desc: '' },
+      en: { title: 'Google to pay $1B, let schools opt out of AI mode in FTC settlement', desc: '' },
+      source: 'HN (malshe)', time: '15:54', heat: 95,
+      tags: ["model", "product"], url: 'https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/'
     },
     {
-      id: 8064,
-      zh: { title: '[arXiv] From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo', desc: 'Despite growing progress in automating different aspects of language model development, the broader ' },
-      ja: { title: '[arXiv] From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo', desc: 'Despite growing progress in automating different aspects of language model development, the broader ' },
-      en: { title: '[arXiv] From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo', desc: 'Despite growing progress in automating different aspects of language model development, the broader ' },
-      source: 'arXiv', time: '01:57', heat: 73,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.22933v1'
+      id: 9744,
+      zh: { title: 'OpenAI: Dynamic Weird Machine Programming', desc: '' },
+      ja: { title: 'OpenAI: Dynamic Weird Machine Programming', desc: '' },
+      en: { title: 'OpenAI: Dynamic Weird Machine Programming', desc: '' },
+      source: 'HN (notfried)', time: '13:05', heat: 70,
+      tags: ["model", "product"], url: 'https://openai.com/index/dynamic-weird-machine-programming/'
     },
     {
-      id: 3397,
-      zh: { title: '[arXiv] PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs', desc: 'Personal preferences shape real-world decisions through rich structures, including composition, prio' },
-      ja: { title: '[arXiv] PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs', desc: 'Personal preferences shape real-world decisions through rich structures, including composition, prio' },
-      en: { title: '[arXiv] PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs', desc: 'Personal preferences shape real-world decisions through rich structures, including composition, prio' },
-      source: 'arXiv', time: '01:57', heat: 76,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.22794v1'
-    },
-  ]},
-  { day: '2026-12-15', items: [
-    {
-      id: 1233,
-      zh: { title: 'Gemini Decision 2', desc: '' },
-      ja: { title: 'Gemini Decision 2', desc: '' },
-      en: { title: 'Gemini Decision 2', desc: '' },
-      source: 'HN (ravenical)', time: '22:07', heat: 95,
-      tags: ["model", "product"], url: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/'
+      id: 9550,
+      zh: { title: '[arXiv] The Case for Machine Cognition', desc: 'Learnt artificial systems now display capabilities that invite cognitive description (analogy, plann' },
+      ja: { title: '[arXiv] The Case for Machine Cognition', desc: 'Learnt artificial systems now display capabilities that invite cognitive description (analogy, plann' },
+      en: { title: '[arXiv] The Case for Machine Cognition', desc: 'Learnt artificial systems now display capabilities that invite cognitive description (analogy, plann' },
+      source: 'arXiv', time: '16:46', heat: 76,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.25135v1'
     },
     {
-      id: 7212,
-      zh: { title: 'Go Contributions in the LLM Era', desc: '' },
-      ja: { title: 'Go Contributions in the LLM Era', desc: '' },
-      en: { title: 'Go Contributions in the LLM Era', desc: '' },
-      source: 'HN (technics256)', time: '14:53', heat: 95,
-      tags: ["model", "product"], url: 'https://go.dev/blog/llm-era'
+      id: 2298,
+      zh: { title: '[arXiv] Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry', desc: 'Audio language models can now name single musical notes and tell which of two notes is higher. Yet t' },
+      ja: { title: '[arXiv] Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry', desc: 'Audio language models can now name single musical notes and tell which of two notes is higher. Yet t' },
+      en: { title: '[arXiv] Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry', desc: 'Audio language models can now name single musical notes and tell which of two notes is higher. Yet t' },
+      source: 'arXiv', time: '16:46', heat: 84,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.25128v1'
     },
     {
-      id: 4426,
-      zh: { title: 'AI was cheap until we couldn\'t work without it', desc: '' },
-      ja: { title: 'AI was cheap until we couldn\'t work without it', desc: '' },
-      en: { title: 'AI was cheap until we couldn\'t work without it', desc: '' },
-      source: 'HN (syntheticheart)', time: '21:57', heat: 83,
-      tags: ["model", "product"], url: 'https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/'
+      id: 5931,
+      zh: { title: '[arXiv] Theta: A Foundation Model of Neural Networks', desc: 'Today\'s neural networks learn from text, images, or code. We introduce Theta, a foundation model tha' },
+      ja: { title: '[arXiv] Theta: A Foundation Model of Neural Networks', desc: 'Today\'s neural networks learn from text, images, or code. We introduce Theta, a foundation model tha' },
+      en: { title: '[arXiv] Theta: A Foundation Model of Neural Networks', desc: 'Today\'s neural networks learn from text, images, or code. We introduce Theta, a foundation model tha' },
+      source: 'arXiv', time: '16:46', heat: 68,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.25075v1'
     },
     {
-      id: 2773,
-      zh: { title: 'The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB', desc: '' },
-      ja: { title: 'The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB', desc: '' },
-      en: { title: 'The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB', desc: '' },
-      source: 'HN (jo3_l)', time: '16:19', heat: 95,
-      tags: ["model", "product"], url: 'https://jo3-l.dev/posts/chonky-sdk/'
+      id: 4463,
+      zh: { title: '[arXiv] AnchorOpt: Structured Runtime Optimization in Agent Harnesses', desc: 'Agent harnesses govern consequential runtime decisions around language models, including tool invoca' },
+      ja: { title: '[arXiv] AnchorOpt: Structured Runtime Optimization in Agent Harnesses', desc: 'Agent harnesses govern consequential runtime decisions around language models, including tool invoca' },
+      en: { title: '[arXiv] AnchorOpt: Structured Runtime Optimization in Agent Harnesses', desc: 'Agent harnesses govern consequential runtime decisions around language models, including tool invoca' },
+      source: 'arXiv', time: '16:46', heat: 66,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.25069v1'
+    },
+    {
+      id: 1743,
+      zh: { title: '[arXiv] Digital personas, human biases: Measuring math-related gender biases and anxiety in LLMs', desc: 'Purpose - Large language models (LLMs) can tackle math problems, yet evaluating model accuracy alone' },
+      ja: { title: '[arXiv] Digital personas, human biases: Measuring math-related gender biases and anxiety in LLMs', desc: 'Purpose - Large language models (LLMs) can tackle math problems, yet evaluating model accuracy alone' },
+      en: { title: '[arXiv] Digital personas, human biases: Measuring math-related gender biases and anxiety in LLMs', desc: 'Purpose - Large language models (LLMs) can tackle math problems, yet evaluating model accuracy alone' },
+      source: 'arXiv', time: '16:46', heat: 69,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.25052v1'
     },
   ]},
 ];
