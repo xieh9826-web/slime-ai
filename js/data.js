@@ -1,9 +1,51 @@
 // AISlime — Auto-generated news data
-// Generated: 2026-12-17T21:50:25.115445+00:00
+// Generated: 2026-12-18T04:13:42.319842+00:00
 const NEWS_DATA = [
+  { day: '2026-12-18', items: [
+    {
+      id: 5091,
+      zh: { title: '[arXiv] Usersonas: How Language Models Hold and Use Information About the User', desc: 'Post-trained language models are designed to play an assistant, but pre-trained models can play both' },
+      ja: { title: '[arXiv] Usersonas: How Language Models Hold and Use Information About the User', desc: 'Post-trained language models are designed to play an assistant, but pre-trained models can play both' },
+      en: { title: '[arXiv] Usersonas: How Language Models Hold and Use Information About the User', desc: 'Post-trained language models are designed to play an assistant, but pre-trained models can play both' },
+      source: 'arXiv', time: '04:13', heat: 72,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.29034v1'
+    },
+    {
+      id: 1845,
+      zh: { title: '[arXiv] Bilge-9B on a Single Laptop: A Local Evaluation of a Turkish Base Language Model against Gemma-2-9b ', desc: 'Bilge-9B-Base is an open-weight Turkish base model that T"UB.ITAK B.ILGEM released in December 2026,' },
+      ja: { title: '[arXiv] Bilge-9B on a Single Laptop: A Local Evaluation of a Turkish Base Language Model against Gemma-2-9b ', desc: 'Bilge-9B-Base is an open-weight Turkish base model that T"UB.ITAK B.ILGEM released in December 2026,' },
+      en: { title: '[arXiv] Bilge-9B on a Single Laptop: A Local Evaluation of a Turkish Base Language Model against Gemma-2-9b ', desc: 'Bilge-9B-Base is an open-weight Turkish base model that T"UB.ITAK B.ILGEM released in December 2026,' },
+      source: 'arXiv', time: '04:13', heat: 68,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.28947v1'
+    },
+    {
+      id: 3103,
+      zh: { title: '[arXiv] Hallucination Detection in Diffusion Language Models via Sparse Token Informativeness', desc: 'Diffusion large language models (DLMs) have recently emerged as a promising alternative to autoregre' },
+      ja: { title: '[arXiv] Hallucination Detection in Diffusion Language Models via Sparse Token Informativeness', desc: 'Diffusion large language models (DLMs) have recently emerged as a promising alternative to autoregre' },
+      en: { title: '[arXiv] Hallucination Detection in Diffusion Language Models via Sparse Token Informativeness', desc: 'Diffusion large language models (DLMs) have recently emerged as a promising alternative to autoregre' },
+      source: 'arXiv', time: '04:13', heat: 67,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.28946v1'
+    },
+    {
+      id: 4129,
+      zh: { title: '[arXiv] Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-T', desc: 'Full-duplex voice agents need sub-second interruption handling alongside multi-second reasoning and ' },
+      ja: { title: '[arXiv] Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-T', desc: 'Full-duplex voice agents need sub-second interruption handling alongside multi-second reasoning and ' },
+      en: { title: '[arXiv] Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-T', desc: 'Full-duplex voice agents need sub-second interruption handling alongside multi-second reasoning and ' },
+      source: 'arXiv', time: '04:13', heat: 79,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.28911v1'
+    },
+    {
+      id: 4961,
+      zh: { title: '[arXiv] DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression', desc: 'Context compression can reduce language model inference costs, but a fixed retention budget may disc' },
+      ja: { title: '[arXiv] DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression', desc: 'Context compression can reduce language model inference costs, but a fixed retention budget may disc' },
+      en: { title: '[arXiv] DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression', desc: 'Context compression can reduce language model inference costs, but a fixed retention budget may disc' },
+      source: 'arXiv', time: '04:13', heat: 77,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.28907v1'
+    },
+  ]},
   { day: '2026-12-17', items: [
     {
-      id: 5990,
+      id: 3638,
       zh: { title: 'Mistral 5 Nano and Flash', desc: '' },
       ja: { title: 'Mistral 5 Nano and Flash', desc: '' },
       en: { title: 'Mistral 5 Nano and Flash', desc: '' },
@@ -11,31 +53,15 @@ const NEWS_DATA = [
       tags: ["model", "product"], url: 'https://mistral.ai/news/mistral-5/'
     },
     {
-      id: 8297,
-      zh: { title: 'AI companies said the quiet part out loud', desc: '' },
-      ja: { title: 'AI companies said the quiet part out loud', desc: '' },
-      en: { title: 'AI companies said the quiet part out loud', desc: '' },
-      source: 'HN (coryalthoff)', time: '21:33', heat: 59,
-      tags: ["model", "product"], url: 'https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud'
+      id: 9955,
+      zh: { title: 'Gmail "Send as" for third-party accounts is staying', desc: '' },
+      ja: { title: 'Gmail "Send as" for third-party accounts is staying', desc: '' },
+      en: { title: 'Gmail "Send as" for third-party accounts is staying', desc: '' },
+      source: 'HN (nreece)', time: '06:42', heat: 95,
+      tags: ["model", "product"], url: 'https://support.google.com/mail/answer/17101213?hl=en'
     },
     {
-      id: 5515,
-      zh: { title: 'Claude Conjectures', desc: '' },
-      ja: { title: 'Claude Conjectures', desc: '' },
-      en: { title: 'Claude Conjectures', desc: '' },
-      source: 'HN (acossta)', time: '17:05', heat: 95,
-      tags: ["model", "product"], url: 'https://www.anthropic.com/conjectures'
-    },
-    {
-      id: 8266,
-      zh: { title: 'Sprites (YC W22) is hiring an AI harness engineer in San Francisco', desc: '' },
-      ja: { title: 'Sprites (YC W22) is hiring an AI harness engineer in San Francisco', desc: '' },
-      en: { title: 'Sprites (YC W22) is hiring an AI harness engineer in San Francisco', desc: '' },
-      source: 'HN (siamakfrey)', time: '21:00', heat: 50,
-      tags: ["model", "product"], url: 'https://www.workatastartup.com/jobs/131519'
-    },
-    {
-      id: 9041,
+      id: 1179,
       zh: { title: '1Password autofill leaked name, email and partial card numbers', desc: '' },
       ja: { title: '1Password autofill leaked name, email and partial card numbers', desc: '' },
       en: { title: '1Password autofill leaked name, email and partial card numbers', desc: '' },
@@ -43,44 +69,20 @@ const NEWS_DATA = [
       tags: ["model", "product"], url: 'https://www.terra.security/blog/1leak-1password-autofill-leak'
     },
     {
-      id: 2592,
-      zh: { title: '[arXiv] Sampling a Language Model by Perturbing Its Weights', desc: 'Language models do not have to be sampled in token space alone. They can also be sampled in weight s' },
-      ja: { title: '[arXiv] Sampling a Language Model by Perturbing Its Weights', desc: 'Language models do not have to be sampled in token space alone. They can also be sampled in weight s' },
-      en: { title: '[arXiv] Sampling a Language Model by Perturbing Its Weights', desc: 'Language models do not have to be sampled in token space alone. They can also be sampled in weight s' },
-      source: 'arXiv', time: '21:50', heat: 67,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.27227v1'
+      id: 1032,
+      zh: { title: 'Claude Conjectures', desc: '' },
+      ja: { title: 'Claude Conjectures', desc: '' },
+      en: { title: 'Claude Conjectures', desc: '' },
+      source: 'HN (acossta)', time: '17:05', heat: 95,
+      tags: ["model", "product"], url: 'https://www.anthropic.com/conjectures'
     },
     {
-      id: 9724,
-      zh: { title: '[arXiv] Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development', desc: 'Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-imp' },
-      ja: { title: '[arXiv] Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development', desc: 'Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-imp' },
-      en: { title: '[arXiv] Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development', desc: 'Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-imp' },
-      source: 'arXiv', time: '21:50', heat: 75,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.27214v1'
-    },
-    {
-      id: 6037,
-      zh: { title: '[arXiv] Conformal Prediction Under Calibration Data Leakage in Language Models', desc: 'Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliabilit' },
-      ja: { title: '[arXiv] Conformal Prediction Under Calibration Data Leakage in Language Models', desc: 'Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliabilit' },
-      en: { title: '[arXiv] Conformal Prediction Under Calibration Data Leakage in Language Models', desc: 'Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliabilit' },
-      source: 'arXiv', time: '21:50', heat: 69,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.27189v1'
-    },
-    {
-      id: 9682,
-      zh: { title: '[arXiv] Exploring Natural Language Interfaces for Storage Systems', desc: 'Storage systems traditionally expose structured APIs with explicitly defined operation semantics. As' },
-      ja: { title: '[arXiv] Exploring Natural Language Interfaces for Storage Systems', desc: 'Storage systems traditionally expose structured APIs with explicitly defined operation semantics. As' },
-      en: { title: '[arXiv] Exploring Natural Language Interfaces for Storage Systems', desc: 'Storage systems traditionally expose structured APIs with explicitly defined operation semantics. As' },
-      source: 'arXiv', time: '21:50', heat: 70,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.27088v1'
-    },
-    {
-      id: 4157,
-      zh: { title: '[arXiv] Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Gr', desc: 'Question answering systems increasingly cite the passages they read, yet few resources can check whe' },
-      ja: { title: '[arXiv] Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Gr', desc: 'Question answering systems increasingly cite the passages they read, yet few resources can check whe' },
-      en: { title: '[arXiv] Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Gr', desc: 'Question answering systems increasingly cite the passages they read, yet few resources can check whe' },
-      source: 'arXiv', time: '21:50', heat: 76,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.27085v1'
+      id: 5374,
+      zh: { title: 'Ask HN: Google disabled my company\'s billing mail out of the blue', desc: '' },
+      ja: { title: 'Ask HN: Google disabled my company\'s billing mail out of the blue', desc: '' },
+      en: { title: 'Ask HN: Google disabled my company\'s billing mail out of the blue', desc: '' },
+      source: 'HN (natezwe)', time: '14:24', heat: 95,
+      tags: ["model", "product"], url: 'https://news.ycombinator.com/item?id=50936177'
     },
   ]},
 ];
