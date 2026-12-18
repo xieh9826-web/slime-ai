@@ -1,88 +1,86 @@
 // AISlime — Auto-generated news data
-// Generated: 2026-12-18T12:04:48.361547+00:00
+// Generated: 2026-12-18T21:39:13.012078+00:00
 const NEWS_DATA = [
   { day: '2026-12-18', items: [
     {
-      id: 6452,
-      zh: { title: 'Lies, Damned Lies, and AI Benchmarks', desc: '' },
-      ja: { title: 'Lies, Damned Lies, and AI Benchmarks', desc: '' },
-      en: { title: 'Lies, Damned Lies, and AI Benchmarks', desc: '' },
-      source: 'HN (matt_d)', time: '08:44', heat: 95,
-      tags: ["model", "product"], url: 'https://hamel.dev/blog/posts/benchmarks/'
+      id: 4970,
+      zh: { title: 'Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)', desc: '' },
+      ja: { title: 'Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)', desc: '' },
+      en: { title: 'Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)', desc: '' },
+      source: 'HN (V3sr)', time: '19:57', heat: 90,
+      tags: ["model", "product"], url: 'https://github.com/V3sr/chonk.cpp'
     },
     {
-      id: 3413,
-      zh: { title: 'Open-source ~30 MB Go alternative to OpenAI Skydive', desc: '' },
-      ja: { title: 'Open-source ~30 MB Go alternative to OpenAI Skydive', desc: '' },
-      en: { title: 'Open-source ~30 MB Go alternative to OpenAI Skydive', desc: '' },
-      source: 'HN (bigwhite)', time: '05:30', heat: 95,
-      tags: ["model", "product"], url: 'https://github.com/web-casa/divemakeup'
+      id: 9704,
+      zh: { title: 'GPT‑Live‑1.2 with full-duplex video', desc: '' },
+      ja: { title: 'GPT‑Live‑1.2 with full-duplex video', desc: '' },
+      en: { title: 'GPT‑Live‑1.2 with full-duplex video', desc: '' },
+      source: 'HN (ilkkao)', time: '16:04', heat: 95,
+      tags: ["model", "product"], url: 'https://openai.com/index/introducing-gpt-live-1-2/'
     },
     {
-      id: 8317,
+      id: 2934,
+      zh: { title: 'Gemini Helium', desc: '' },
+      ja: { title: 'Gemini Helium', desc: '' },
+      en: { title: 'Gemini Helium', desc: '' },
+      source: 'HN (_hmj)', time: '16:33', heat: 95,
+      tags: ["model", "product"], url: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/'
+    },
+    {
+      id: 2994,
+      zh: { title: 'Anthropic\'s Rattle Language', desc: '' },
+      ja: { title: 'Anthropic\'s Rattle Language', desc: '' },
+      en: { title: 'Anthropic\'s Rattle Language', desc: '' },
+      source: 'HN (guybedo)', time: '16:15', heat: 95,
+      tags: ["model", "product"], url: 'https://github.com/anthropics/rattle'
+    },
+    {
+      id: 1559,
+      zh: { title: 'M 7.1 – East of Hokkaido, Japan', desc: '' },
+      ja: { title: 'M 7.1 – East of Hokkaido, Japan', desc: '' },
+      en: { title: 'M 7.1 – East of Hokkaido, Japan', desc: '' },
+      source: 'HN (mikhael)', time: '18:48', heat: 95,
+      tags: ["model", "product"], url: 'https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive'
+    },
+    {
+      id: 2386,
       zh: { title: '[arXiv] Joint Discrete Diffusion', desc: 'Discrete diffusion language models can generate many tokens in parallel, but typically sample each t' },
       ja: { title: '[arXiv] Joint Discrete Diffusion', desc: 'Discrete diffusion language models can generate many tokens in parallel, but typically sample each t' },
       en: { title: '[arXiv] Joint Discrete Diffusion', desc: 'Discrete diffusion language models can generate many tokens in parallel, but typically sample each t' },
-      source: 'arXiv', time: '12:04', heat: 83,
+      source: 'arXiv', time: '21:39', heat: 85,
       tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.29437v1'
     },
     {
-      id: 3393,
+      id: 2716,
       zh: { title: '[arXiv] Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding', desc: 'Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as vo' },
       ja: { title: '[arXiv] Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding', desc: 'Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as vo' },
       en: { title: '[arXiv] Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding', desc: 'Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as vo' },
-      source: 'arXiv', time: '12:04', heat: 84,
+      source: 'arXiv', time: '21:39', heat: 77,
       tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.29421v1'
     },
     {
-      id: 1335,
+      id: 7363,
       zh: { title: '[arXiv] Executable annotations of SAE features', desc: 'Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fi' },
       ja: { title: '[arXiv] Executable annotations of SAE features', desc: 'Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fi' },
       en: { title: '[arXiv] Executable annotations of SAE features', desc: 'Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fi' },
-      source: 'arXiv', time: '12:04', heat: 74,
+      source: 'arXiv', time: '21:39', heat: 69,
       tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.29416v1'
     },
     {
-      id: 2457,
+      id: 2632,
       zh: { title: '[arXiv] Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation', desc: 'Current LLM-based question answering systems provide cited evidence for their claims. However, deter' },
       ja: { title: '[arXiv] Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation', desc: 'Current LLM-based question answering systems provide cited evidence for their claims. However, deter' },
       en: { title: '[arXiv] Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation', desc: 'Current LLM-based question answering systems provide cited evidence for their claims. However, deter' },
-      source: 'arXiv', time: '12:04', heat: 71,
+      source: 'arXiv', time: '21:39', heat: 81,
       tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.29410v1'
     },
     {
-      id: 3773,
+      id: 8064,
       zh: { title: '[arXiv] CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness', desc: 'Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning c' },
       ja: { title: '[arXiv] CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness', desc: 'Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning c' },
       en: { title: '[arXiv] CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness', desc: 'Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning c' },
-      source: 'arXiv', time: '12:04', heat: 65,
+      source: 'arXiv', time: '21:39', heat: 73,
       tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.29399v1'
-    },
-  ]},
-  { day: '2026-12-17', items: [
-    {
-      id: 1082,
-      zh: { title: 'Mistral 5 Nano and Flash', desc: '' },
-      ja: { title: 'Mistral 5 Nano and Flash', desc: '' },
-      en: { title: 'Mistral 5 Nano and Flash', desc: '' },
-      source: 'HN (terramex)', time: '18:33', heat: 95,
-      tags: ["model", "product"], url: 'https://mistral.ai/news/mistral-5/'
-    },
-    {
-      id: 7071,
-      zh: { title: 'Gmail "Send as" for third-party accounts is staying', desc: '' },
-      ja: { title: 'Gmail "Send as" for third-party accounts is staying', desc: '' },
-      en: { title: 'Gmail "Send as" for third-party accounts is staying', desc: '' },
-      source: 'HN (nreece)', time: '06:42', heat: 95,
-      tags: ["model", "product"], url: 'https://support.google.com/mail/answer/17101213?hl=en'
-    },
-    {
-      id: 9016,
-      zh: { title: '1Password autofill leaked name, email and partial card numbers', desc: '' },
-      ja: { title: '1Password autofill leaked name, email and partial card numbers', desc: '' },
-      en: { title: '1Password autofill leaked name, email and partial card numbers', desc: '' },
-      source: 'HN (mkmk)', time: '17:43', heat: 95,
-      tags: ["model", "product"], url: 'https://www.terra.security/blog/1leak-1password-autofill-leak'
     },
   ]},
 ];
