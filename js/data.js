@@ -1,48 +1,86 @@
 // AISlime — Auto-generated news data
-// Generated: 2026-12-22T00:07:07.074837+00:00
+// Generated: 2026-12-22T13:35:52.381289+00:00
 const NEWS_DATA = [
-  { day: '2026-12-21', items: [
+  { day: '2026-12-22', items: [
     {
-      id: 2175,
-      zh: { title: 'Upload your agent logs to accelerate open-source LLM research', desc: '' },
-      ja: { title: 'Upload your agent logs to accelerate open-source LLM research', desc: '' },
-      en: { title: 'Upload your agent logs to accelerate open-source LLM research', desc: '' },
-      source: 'HN (MonLiH)', time: '19:52', heat: 95,
-      tags: ["model", "product"], url: 'https://commontraces.org/'
+      id: 7625,
+      zh: { title: 'Claude won\'t finish an XSS audit on my own website without “Defense Access”', desc: '' },
+      ja: { title: 'Claude won\'t finish an XSS audit on my own website without “Defense Access”', desc: '' },
+      en: { title: 'Claude won\'t finish an XSS audit on my own website without “Defense Access”', desc: '' },
+      source: 'HN (hoodied)', time: '06:05', heat: 95,
+      tags: ["model", "product"], url: 'https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27'
     },
     {
-      id: 6738,
-      zh: { title: 'IACR Board Statement on AI and the Future of Open Cryptographic Research', desc: '' },
-      ja: { title: 'IACR Board Statement on AI and the Future of Open Cryptographic Research', desc: '' },
-      en: { title: 'IACR Board Statement on AI and the Future of Open Cryptographic Research', desc: '' },
-      source: 'HN (aburan28)', time: '22:56', heat: 59,
-      tags: ["model", "product"], url: 'https://iacr.org/policy/ai_statement.html'
+      id: 1180,
+      zh: { title: 'Ask HN: Any way we could have an additional, non-AI frontpage?', desc: '' },
+      ja: { title: 'Ask HN: Any way we could have an additional, non-AI frontpage?', desc: '' },
+      en: { title: 'Ask HN: Any way we could have an additional, non-AI frontpage?', desc: '' },
+      source: 'HN (pif)', time: '09:36', heat: 95,
+      tags: ["model", "product"], url: 'https://news.ycombinator.com/item?id=51004044'
     },
     {
-      id: 8090,
-      zh: { title: 'OpenAI Voyager', desc: '' },
-      ja: { title: 'OpenAI Voyager', desc: '' },
-      en: { title: 'OpenAI Voyager', desc: '' },
-      source: 'HN (thm)', time: '13:58', heat: 95,
-      tags: ["model", "product"], url: 'https://openai.com/index/voyager/'
+      id: 8072,
+      zh: { title: 'DeepSeek prices may be causing Anthropic to influence government regulations', desc: '' },
+      ja: { title: 'DeepSeek prices may be causing Anthropic to influence government regulations', desc: '' },
+      en: { title: 'DeepSeek prices may be causing Anthropic to influence government regulations', desc: '' },
+      source: 'HN (0xbadcafebee)', time: '02:18', heat: 95,
+      tags: ["model", "product"], url: 'https://mutable.cc/blog/deepseek-is-crushing-anthropic/'
     },
     {
-      id: 9449,
-      zh: { title: 'GPT‑Ada helps physicists make progress on decades-old problems', desc: '' },
-      ja: { title: 'GPT‑Ada helps physicists make progress on decades-old problems', desc: '' },
-      en: { title: 'GPT‑Ada helps physicists make progress on decades-old problems', desc: '' },
-      source: 'HN (chaos_emergent)', time: '13:56', heat: 95,
-      tags: ["model", "product"], url: 'https://openai.com/index/gpt-ada-physics/'
+      id: 5177,
+      zh: { title: 'Ask HN: Where did you move to from Claude Code', desc: '' },
+      ja: { title: 'Ask HN: Where did you move to from Claude Code', desc: '' },
+      en: { title: 'Ask HN: Where did you move to from Claude Code', desc: '' },
+      source: 'HN (fnoef)', time: '07:21', heat: 95,
+      tags: ["model", "product"], url: 'https://news.ycombinator.com/item?id=51002896'
     },
-  ]},
-  { day: '2026-12-20', items: [
     {
-      id: 8373,
-      zh: { title: 'How the carrier snail carefully dresses itself', desc: '' },
-      ja: { title: 'How the carrier snail carefully dresses itself', desc: '' },
-      en: { title: 'How the carrier snail carefully dresses itself', desc: '' },
-      source: 'HN (bipi)', time: '20:28', heat: 54,
-      tags: ["model", "product"], url: 'https://news.umich.edu/fit-check-how-the-carrier-snail-carefully-dresses-itself/'
+      id: 4154,
+      zh: { title: 'I\'m canceling my Anthropic Max subscription', desc: '' },
+      ja: { title: 'I\'m canceling my Anthropic Max subscription', desc: '' },
+      en: { title: 'I\'m canceling my Anthropic Max subscription', desc: '' },
+      source: 'HN (Can_K)', time: '07:34', heat: 95,
+      tags: ["model", "product"], url: 'https://news.ycombinator.com/item?id=51002983'
+    },
+    {
+      id: 9832,
+      zh: { title: '[arXiv] StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache', desc: 'Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU me' },
+      ja: { title: '[arXiv] StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache', desc: 'Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU me' },
+      en: { title: '[arXiv] StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache', desc: 'Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU me' },
+      source: 'arXiv', time: '13:35', heat: 66,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.35527v1'
+    },
+    {
+      id: 5561,
+      zh: { title: '[arXiv] Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks', desc: 'Self-distillation has emerged as a strong alternative to reinforcement learning with verifiable rewa' },
+      ja: { title: '[arXiv] Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks', desc: 'Self-distillation has emerged as a strong alternative to reinforcement learning with verifiable rewa' },
+      en: { title: '[arXiv] Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks', desc: 'Self-distillation has emerged as a strong alternative to reinforcement learning with verifiable rewa' },
+      source: 'arXiv', time: '13:35', heat: 67,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.35406v1'
+    },
+    {
+      id: 8120,
+      zh: { title: '[arXiv] Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity', desc: 'One psychological account defines creativity as constrained problem solving, shaped by five situatio' },
+      ja: { title: '[arXiv] Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity', desc: 'One psychological account defines creativity as constrained problem solving, shaped by five situatio' },
+      en: { title: '[arXiv] Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity', desc: 'One psychological account defines creativity as constrained problem solving, shaped by five situatio' },
+      source: 'arXiv', time: '13:35', heat: 74,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.35267v1'
+    },
+    {
+      id: 3974,
+      zh: { title: '[arXiv] SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing', desc: 'In academic writing, researchers use large language models to draft new passages and revise existing' },
+      ja: { title: '[arXiv] SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing', desc: 'In academic writing, researchers use large language models to draft new passages and revise existing' },
+      en: { title: '[arXiv] SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing', desc: 'In academic writing, researchers use large language models to draft new passages and revise existing' },
+      source: 'arXiv', time: '13:35', heat: 72,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.35160v1'
+    },
+    {
+      id: 1340,
+      zh: { title: '[arXiv] Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers', desc: 'Coding agents are expected to perform like senior engineers: they are tasked with building features ' },
+      ja: { title: '[arXiv] Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers', desc: 'Coding agents are expected to perform like senior engineers: they are tasked with building features ' },
+      en: { title: '[arXiv] Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers', desc: 'Coding agents are expected to perform like senior engineers: they are tasked with building features ' },
+      source: 'arXiv', time: '13:35', heat: 75,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.35119v1'
     },
   ]},
 ];
