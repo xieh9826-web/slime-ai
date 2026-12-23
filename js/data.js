@@ -1,88 +1,86 @@
 // AISlime — Auto-generated news data
-// Generated: 2026-12-23T13:12:11.192957+00:00
+// Generated: 2026-12-23T22:37:32.834280+00:00
 const NEWS_DATA = [
   { day: '2026-12-23', items: [
     {
-      id: 2651,
-      zh: { title: 'Tell HN: Claude Is Stopping My Everything', desc: '' },
-      ja: { title: 'Tell HN: Claude Is Stopping My Everything', desc: '' },
-      en: { title: 'Tell HN: Claude Is Stopping My Everything', desc: '' },
-      source: 'HN (cik)', time: '08:07', heat: 95,
-      tags: ["model", "product"], url: 'https://news.ycombinator.com/item?id=51019938'
+      id: 4973,
+      zh: { title: 'Show HN: Tracking HN sentiment on AI labs and their models', desc: '' },
+      ja: { title: 'Show HN: Tracking HN sentiment on AI labs and their models', desc: '' },
+      en: { title: 'Show HN: Tracking HN sentiment on AI labs and their models', desc: '' },
+      source: 'HN (hubraumhugo)', time: '17:46', heat: 95,
+      tags: ["model", "product"], url: 'https://www.adriankrebs.ch/hn-lab-sentiment/'
     },
     {
-      id: 6605,
-      zh: { title: 'Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?', desc: '' },
-      ja: { title: 'Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?', desc: '' },
-      en: { title: 'Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?', desc: '' },
-      source: 'HN (fouc)', time: '08:57', heat: 95,
-      tags: ["model", "product"], url: 'https://news.ycombinator.com/item?id=51020354'
+      id: 7646,
+      zh: { title: 'Tell HN: OpenAI is nerfing their models too, even with Daybreak', desc: '' },
+      ja: { title: 'Tell HN: OpenAI is nerfing their models too, even with Daybreak', desc: '' },
+      en: { title: 'Tell HN: OpenAI is nerfing their models too, even with Daybreak', desc: '' },
+      source: 'HN (stackghost)', time: '19:26', heat: 95,
+      tags: ["model", "product"], url: 'https://news.ycombinator.com/item?id=51027707'
     },
     {
-      id: 1035,
-      zh: { title: 'Cloudflare\'s Responsible AI page stops saying they don\'t train LLMs on your data', desc: '' },
-      ja: { title: 'Cloudflare\'s Responsible AI page stops saying they don\'t train LLMs on your data', desc: '' },
-      en: { title: 'Cloudflare\'s Responsible AI page stops saying they don\'t train LLMs on your data', desc: '' },
-      source: 'HN (brushfoot)', time: '00:28', heat: 95,
-      tags: ["model", "product"], url: 'https://news.ycombinator.com/item?id=51016411'
+      id: 1953,
+      zh: { title: 'Firecracker vs. GVisor for AI Agent Sandboxes', desc: '' },
+      ja: { title: 'Firecracker vs. GVisor for AI Agent Sandboxes', desc: '' },
+      en: { title: 'Firecracker vs. GVisor for AI Agent Sandboxes', desc: '' },
+      source: 'HN (rtam07)', time: '19:56', heat: 87,
+      tags: ["model", "product"], url: 'https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes'
     },
     {
-      id: 5691,
-      zh: { title: 'We found two security vulnerabilities in PewDiePie\'s Odysseus AI workspace', desc: '' },
-      ja: { title: 'We found two security vulnerabilities in PewDiePie\'s Odysseus AI workspace', desc: '' },
-      en: { title: 'We found two security vulnerabilities in PewDiePie\'s Odysseus AI workspace', desc: '' },
-      source: 'HN (makaimc)', time: '11:41', heat: 62,
-      tags: ["model", "product"], url: 'https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace'
+      id: 1913,
+      zh: { title: 'Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB', desc: '' },
+      ja: { title: 'Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB', desc: '' },
+      en: { title: 'Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB', desc: '' },
+      source: 'HN (erfanzar)', time: '13:43', heat: 95,
+      tags: ["model", "product"], url: 'https://github.com/erfanzar/inferrex'
     },
     {
-      id: 3612,
+      id: 9229,
+      zh: { title: 'Anthropic\'s "shadow company" of AI agents', desc: '' },
+      ja: { title: 'Anthropic\'s "shadow company" of AI agents', desc: '' },
+      en: { title: 'Anthropic\'s "shadow company" of AI agents', desc: '' },
+      source: 'HN (yigalirani)', time: '20:58', heat: 76,
+      tags: ["model", "product"], url: 'https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/'
+    },
+    {
+      id: 3337,
       zh: { title: '[arXiv] Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions', desc: 'LLMs now assist with every stage of AI research, from ideation and implementation to literature sear' },
       ja: { title: '[arXiv] Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions', desc: 'LLMs now assist with every stage of AI research, from ideation and implementation to literature sear' },
       en: { title: '[arXiv] Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions', desc: 'LLMs now assist with every stage of AI research, from ideation and implementation to literature sear' },
-      source: 'arXiv', time: '13:12', heat: 76,
+      source: 'arXiv', time: '22:37', heat: 71,
       tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.37726v1'
     },
     {
-      id: 3794,
+      id: 2132,
       zh: { title: '[arXiv] Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems i', desc: 'Citizens often hold diverse and conflicting viewpoints, which make faithful representation of plural' },
       ja: { title: '[arXiv] Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems i', desc: 'Citizens often hold diverse and conflicting viewpoints, which make faithful representation of plural' },
       en: { title: '[arXiv] Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems i', desc: 'Citizens often hold diverse and conflicting viewpoints, which make faithful representation of plural' },
-      source: 'arXiv', time: '13:12', heat: 81,
+      source: 'arXiv', time: '22:37', heat: 70,
       tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.37618v1'
     },
     {
-      id: 1600,
+      id: 9475,
       zh: { title: '[arXiv] AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference', desc: 'Multi-agent large language model (LLM) systems frequently process messages generated by other agents' },
       ja: { title: '[arXiv] AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference', desc: 'Multi-agent large language model (LLM) systems frequently process messages generated by other agents' },
       en: { title: '[arXiv] AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference', desc: 'Multi-agent large language model (LLM) systems frequently process messages generated by other agents' },
-      source: 'arXiv', time: '13:12', heat: 70,
+      source: 'arXiv', time: '22:37', heat: 85,
       tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.37607v1'
     },
     {
-      id: 3989,
+      id: 2409,
       zh: { title: '[arXiv] AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation', desc: 'We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws' },
       ja: { title: '[arXiv] AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation', desc: 'We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws' },
       en: { title: '[arXiv] AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation', desc: 'We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws' },
-      source: 'arXiv', time: '13:12', heat: 80,
+      source: 'arXiv', time: '22:37', heat: 82,
       tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.37602v1'
     },
     {
-      id: 2428,
+      id: 8923,
       zh: { title: '[arXiv] Possible or Permitted? How Stated Rules Shape What Language Models Count as Possible', desc: 'Whether an action counts as possible depends on which facts and norms the word is evaluated against,' },
       ja: { title: '[arXiv] Possible or Permitted? How Stated Rules Shape What Language Models Count as Possible', desc: 'Whether an action counts as possible depends on which facts and norms the word is evaluated against,' },
       en: { title: '[arXiv] Possible or Permitted? How Stated Rules Shape What Language Models Count as Possible', desc: 'Whether an action counts as possible depends on which facts and norms the word is evaluated against,' },
-      source: 'arXiv', time: '13:12', heat: 66,
+      source: 'arXiv', time: '22:37', heat: 73,
       tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.37566v1'
-    },
-  ]},
-  { day: '2026-12-22', items: [
-    {
-      id: 7452,
-      zh: { title: 'Mistral launching new Max-Tier: $1.8k in Vibe usage', desc: '' },
-      ja: { title: 'Mistral launching new Max-Tier: $1.8k in Vibe usage', desc: '' },
-      en: { title: 'Mistral launching new Max-Tier: $1.8k in Vibe usage', desc: '' },
-      source: 'HN (perks_12)', time: '22:02', heat: 95,
-      tags: ["model", "product"], url: 'https://mistral.ai/pricing/'
     },
   ]},
 ];
