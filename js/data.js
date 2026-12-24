@@ -1,9 +1,51 @@
 // AISlime — Auto-generated news data
-// Generated: 2026-12-23T22:37:32.834280+00:00
+// Generated: 2026-12-24T05:07:16.425871+00:00
 const NEWS_DATA = [
+  { day: '2026-12-24', items: [
+    {
+      id: 6493,
+      zh: { title: '[arXiv] Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work', desc: 'Classic psychology experiments are increasingly used to study language-model agents, but agents may ' },
+      ja: { title: '[arXiv] Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work', desc: 'Classic psychology experiments are increasingly used to study language-model agents, but agents may ' },
+      en: { title: '[arXiv] Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work', desc: 'Classic psychology experiments are increasingly used to study language-model agents, but agents may ' },
+      source: 'arXiv', time: '05:07', heat: 83,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.39769v1'
+    },
+    {
+      id: 2828,
+      zh: { title: '[arXiv] DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts', desc: 'Model merging provides a practical way to combine multiple experts into a single model without retra' },
+      ja: { title: '[arXiv] DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts', desc: 'Model merging provides a practical way to combine multiple experts into a single model without retra' },
+      en: { title: '[arXiv] DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts', desc: 'Model merging provides a practical way to combine multiple experts into a single model without retra' },
+      source: 'arXiv', time: '05:07', heat: 83,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.39741v1'
+    },
+    {
+      id: 3392,
+      zh: { title: '[arXiv] Auditing language models trained to deny their behaviors: What statement likelihoods reveal', desc: 'Developers and auditors need to detect behaviors that language models were trained to deny. Current ' },
+      ja: { title: '[arXiv] Auditing language models trained to deny their behaviors: What statement likelihoods reveal', desc: 'Developers and auditors need to detect behaviors that language models were trained to deny. Current ' },
+      en: { title: '[arXiv] Auditing language models trained to deny their behaviors: What statement likelihoods reveal', desc: 'Developers and auditors need to detect behaviors that language models were trained to deny. Current ' },
+      source: 'arXiv', time: '05:07', heat: 77,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.39708v1'
+    },
+    {
+      id: 6160,
+      zh: { title: '[arXiv] Accuracy Is Stable, Answers Are Not: Characterizing and Harnessing LLM Answer (In)stability', desc: 'LLMs are commonly evaluated using a single accuracy score, yet under non-greedy decoding an LLM can ' },
+      ja: { title: '[arXiv] Accuracy Is Stable, Answers Are Not: Characterizing and Harnessing LLM Answer (In)stability', desc: 'LLMs are commonly evaluated using a single accuracy score, yet under non-greedy decoding an LLM can ' },
+      en: { title: '[arXiv] Accuracy Is Stable, Answers Are Not: Characterizing and Harnessing LLM Answer (In)stability', desc: 'LLMs are commonly evaluated using a single accuracy score, yet under non-greedy decoding an LLM can ' },
+      source: 'arXiv', time: '05:07', heat: 71,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.39664v1'
+    },
+    {
+      id: 9023,
+      zh: { title: '[arXiv] Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence', desc: 'As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-' },
+      ja: { title: '[arXiv] Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence', desc: 'As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-' },
+      en: { title: '[arXiv] Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence', desc: 'As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-' },
+      source: 'arXiv', time: '05:07', heat: 75,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.39625v1'
+    },
+  ]},
   { day: '2026-12-23', items: [
     {
-      id: 4973,
+      id: 9479,
       zh: { title: 'Show HN: Tracking HN sentiment on AI labs and their models', desc: '' },
       ja: { title: 'Show HN: Tracking HN sentiment on AI labs and their models', desc: '' },
       en: { title: 'Show HN: Tracking HN sentiment on AI labs and their models', desc: '' },
@@ -11,76 +53,38 @@ const NEWS_DATA = [
       tags: ["model", "product"], url: 'https://www.adriankrebs.ch/hn-lab-sentiment/'
     },
     {
-      id: 7646,
-      zh: { title: 'Tell HN: OpenAI is nerfing their models too, even with Daybreak', desc: '' },
-      ja: { title: 'Tell HN: OpenAI is nerfing their models too, even with Daybreak', desc: '' },
-      en: { title: 'Tell HN: OpenAI is nerfing their models too, even with Daybreak', desc: '' },
-      source: 'HN (stackghost)', time: '19:26', heat: 95,
-      tags: ["model", "product"], url: 'https://news.ycombinator.com/item?id=51027707'
-    },
-    {
-      id: 1953,
+      id: 9221,
       zh: { title: 'Firecracker vs. GVisor for AI Agent Sandboxes', desc: '' },
       ja: { title: 'Firecracker vs. GVisor for AI Agent Sandboxes', desc: '' },
       en: { title: 'Firecracker vs. GVisor for AI Agent Sandboxes', desc: '' },
-      source: 'HN (rtam07)', time: '19:56', heat: 87,
+      source: 'HN (rtam07)', time: '19:56', heat: 95,
       tags: ["model", "product"], url: 'https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes'
     },
     {
-      id: 1913,
+      id: 5504,
+      zh: { title: 'Ono-Sendai Model 7', desc: '' },
+      ja: { title: 'Ono-Sendai Model 7', desc: '' },
+      en: { title: 'Ono-Sendai Model 7', desc: '' },
+      source: 'HN (adrianhon)', time: '23:06', heat: 73,
+      tags: ["model", "product"], url: 'https://runbeyondreality.com/'
+    },
+    {
+      id: 4420,
       zh: { title: 'Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB', desc: '' },
       ja: { title: 'Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB', desc: '' },
       en: { title: 'Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB', desc: '' },
       source: 'HN (erfanzar)', time: '13:43', heat: 95,
       tags: ["model", "product"], url: 'https://github.com/erfanzar/inferrex'
     },
+  ]},
+  { day: '2026-12-22', items: [
     {
-      id: 9229,
-      zh: { title: 'Anthropic\'s "shadow company" of AI agents', desc: '' },
-      ja: { title: 'Anthropic\'s "shadow company" of AI agents', desc: '' },
-      en: { title: 'Anthropic\'s "shadow company" of AI agents', desc: '' },
-      source: 'HN (yigalirani)', time: '20:58', heat: 76,
-      tags: ["model", "product"], url: 'https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/'
-    },
-    {
-      id: 3337,
-      zh: { title: '[arXiv] Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions', desc: 'LLMs now assist with every stage of AI research, from ideation and implementation to literature sear' },
-      ja: { title: '[arXiv] Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions', desc: 'LLMs now assist with every stage of AI research, from ideation and implementation to literature sear' },
-      en: { title: '[arXiv] Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions', desc: 'LLMs now assist with every stage of AI research, from ideation and implementation to literature sear' },
-      source: 'arXiv', time: '22:37', heat: 71,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.37726v1'
-    },
-    {
-      id: 2132,
-      zh: { title: '[arXiv] Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems i', desc: 'Citizens often hold diverse and conflicting viewpoints, which make faithful representation of plural' },
-      ja: { title: '[arXiv] Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems i', desc: 'Citizens often hold diverse and conflicting viewpoints, which make faithful representation of plural' },
-      en: { title: '[arXiv] Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems i', desc: 'Citizens often hold diverse and conflicting viewpoints, which make faithful representation of plural' },
-      source: 'arXiv', time: '22:37', heat: 70,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.37618v1'
-    },
-    {
-      id: 9475,
-      zh: { title: '[arXiv] AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference', desc: 'Multi-agent large language model (LLM) systems frequently process messages generated by other agents' },
-      ja: { title: '[arXiv] AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference', desc: 'Multi-agent large language model (LLM) systems frequently process messages generated by other agents' },
-      en: { title: '[arXiv] AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference', desc: 'Multi-agent large language model (LLM) systems frequently process messages generated by other agents' },
-      source: 'arXiv', time: '22:37', heat: 85,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.37607v1'
-    },
-    {
-      id: 2409,
-      zh: { title: '[arXiv] AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation', desc: 'We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws' },
-      ja: { title: '[arXiv] AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation', desc: 'We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws' },
-      en: { title: '[arXiv] AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation', desc: 'We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws' },
-      source: 'arXiv', time: '22:37', heat: 82,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.37602v1'
-    },
-    {
-      id: 8923,
-      zh: { title: '[arXiv] Possible or Permitted? How Stated Rules Shape What Language Models Count as Possible', desc: 'Whether an action counts as possible depends on which facts and norms the word is evaluated against,' },
-      ja: { title: '[arXiv] Possible or Permitted? How Stated Rules Shape What Language Models Count as Possible', desc: 'Whether an action counts as possible depends on which facts and norms the word is evaluated against,' },
-      en: { title: '[arXiv] Possible or Permitted? How Stated Rules Shape What Language Models Count as Possible', desc: 'Whether an action counts as possible depends on which facts and norms the word is evaluated against,' },
-      source: 'arXiv', time: '22:37', heat: 73,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.37566v1'
+      id: 1424,
+      zh: { title: 'Deterministic GPU training and inference with integers instead of floats', desc: '' },
+      ja: { title: 'Deterministic GPU training and inference with integers instead of floats', desc: '' },
+      en: { title: 'Deterministic GPU training and inference with integers instead of floats', desc: '' },
+      source: 'HN (sumbry)', time: '15:01', heat: 68,
+      tags: ["model", "product"], url: 'https://github.com/dj-haley/nocklayer'
     },
   ]},
 ];
