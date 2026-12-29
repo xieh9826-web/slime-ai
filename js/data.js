@@ -1,88 +1,86 @@
 // AISlime — Auto-generated news data
-// Generated: 2026-12-29T01:31:26.027120+00:00
+// Generated: 2026-12-29T14:38:40.489119+00:00
 const NEWS_DATA = [
   { day: '2026-12-29', items: [
     {
-      id: 1002,
-      zh: { title: '[arXiv] Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning', desc: 'Large language models (LLMs) can explain an algorithm far better than they can execute it themselves' },
-      ja: { title: '[arXiv] Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning', desc: 'Large language models (LLMs) can explain an algorithm far better than they can execute it themselves' },
-      en: { title: '[arXiv] Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning', desc: 'Large language models (LLMs) can explain an algorithm far better than they can execute it themselves' },
-      source: 'arXiv', time: '01:31', heat: 80,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.41432v1'
+      id: 1127,
+      zh: { title: 'Google says attacker copied Gemini 4 Hydrogen and Carbon code', desc: '' },
+      ja: { title: 'Google says attacker copied Gemini 4 Hydrogen and Carbon code', desc: '' },
+      en: { title: 'Google says attacker copied Gemini 4 Hydrogen and Carbon code', desc: '' },
+      source: 'HN (acossta)', time: '14:16', heat: 95,
+      tags: ["model", "product"], url: 'https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/'
     },
     {
-      id: 3927,
-      zh: { title: '[arXiv] At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous C', desc: 'Every year, physicians publish thousands of case reports documenting clinical anomalies that extend ' },
-      ja: { title: '[arXiv] At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous C', desc: 'Every year, physicians publish thousands of case reports documenting clinical anomalies that extend ' },
-      en: { title: '[arXiv] At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous C', desc: 'Every year, physicians publish thousands of case reports documenting clinical anomalies that extend ' },
-      source: 'arXiv', time: '01:31', heat: 81,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.41423v1'
+      id: 4672,
+      zh: { title: 'Sony updates PlayStation privacy policy with AI rules users can\'t opt out of', desc: '' },
+      ja: { title: 'Sony updates PlayStation privacy policy with AI rules users can\'t opt out of', desc: '' },
+      en: { title: 'Sony updates PlayStation privacy policy with AI rules users can\'t opt out of', desc: '' },
+      source: 'HN (g0xA52A2A)', time: '11:37', heat: 95,
+      tags: ["model", "product"], url: 'https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html'
     },
     {
-      id: 1825,
-      zh: { title: '[arXiv] Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss', desc: 'Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable' },
-      ja: { title: '[arXiv] Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss', desc: 'Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable' },
-      en: { title: '[arXiv] Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss', desc: 'Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable' },
-      source: 'arXiv', time: '01:31', heat: 71,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.41406v1'
+      id: 1132,
+      zh: { title: 'Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.', desc: '' },
+      ja: { title: 'Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.', desc: '' },
+      en: { title: 'Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.', desc: '' },
+      source: 'HN (hedgehog0)', time: '13:22', heat: 75,
+      tags: ["model", "product"], url: 'https://github.com/constantterm/gln/tree/main'
     },
     {
-      id: 9829,
-      zh: { title: '[arXiv] Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses', desc: 'A pluggable LLM agent harness extends its capabilities with third-party components from different ca' },
-      ja: { title: '[arXiv] Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses', desc: 'A pluggable LLM agent harness extends its capabilities with third-party components from different ca' },
-      en: { title: '[arXiv] Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses', desc: 'A pluggable LLM agent harness extends its capabilities with third-party components from different ca' },
-      source: 'arXiv', time: '01:31', heat: 83,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.41397v1'
+      id: 5268,
+      zh: { title: 'Removing a fraud prevention test from Claude', desc: '' },
+      ja: { title: 'Removing a fraud prevention test from Claude', desc: '' },
+      en: { title: 'Removing a fraud prevention test from Claude', desc: '' },
+      source: 'HN (matthieu_bl)', time: '01:18', heat: 95,
+      tags: ["model", "product"], url: 'https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude'
     },
     {
-      id: 1619,
-      zh: { title: '[arXiv] DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support', desc: 'Informal caregivers of persons with Alzheimer\'s disease and related dementias often need timely, pra' },
-      ja: { title: '[arXiv] DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support', desc: 'Informal caregivers of persons with Alzheimer\'s disease and related dementias often need timely, pra' },
-      en: { title: '[arXiv] DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support', desc: 'Informal caregivers of persons with Alzheimer\'s disease and related dementias often need timely, pra' },
-      source: 'arXiv', time: '01:31', heat: 73,
-      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.41344v1'
-    },
-  ]},
-  { day: '2026-12-28', items: [
-    {
-      id: 2564,
-      zh: { title: 'Time to DeClaude', desc: '' },
-      ja: { title: 'Time to DeClaude', desc: '' },
-      en: { title: 'Time to DeClaude', desc: '' },
-      source: 'HN (hdjY28)', time: '20:36', heat: 95,
-      tags: ["model", "product"], url: 'https://de-claude.net/'
+      id: 2701,
+      zh: { title: 'Anthropic removes Claude feature that silently scanned your devices', desc: '' },
+      ja: { title: 'Anthropic removes Claude feature that silently scanned your devices', desc: '' },
+      en: { title: 'Anthropic removes Claude feature that silently scanned your devices', desc: '' },
+      source: 'HN (frabjoused)', time: '11:12', heat: 95,
+      tags: ["model", "product"], url: 'https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner'
     },
     {
-      id: 2692,
-      zh: { title: 'Linux man-pages are no longer maintained due to lack of funding', desc: '' },
-      ja: { title: 'Linux man-pages are no longer maintained due to lack of funding', desc: '' },
-      en: { title: 'Linux man-pages are no longer maintained due to lack of funding', desc: '' },
-      source: 'HN (LawnGnome)', time: '20:16', heat: 95,
-      tags: ["model", "product"], url: 'https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/'
+      id: 7466,
+      zh: { title: '[arXiv] LexA: Scaling Language Model Adaptation Beyond GPU Memory', desc: 'Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling' },
+      ja: { title: '[arXiv] LexA: Scaling Language Model Adaptation Beyond GPU Memory', desc: 'Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling' },
+      en: { title: '[arXiv] LexA: Scaling Language Model Adaptation Beyond GPU Memory', desc: 'Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling' },
+      source: 'arXiv', time: '14:38', heat: 72,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.45385v1'
     },
     {
-      id: 7850,
-      zh: { title: 'Check if Claude\'s trojan ran on your device', desc: '' },
-      ja: { title: 'Check if Claude\'s trojan ran on your device', desc: '' },
-      en: { title: 'Check if Claude\'s trojan ran on your device', desc: '' },
-      source: 'HN (prototo3)', time: '20:36', heat: 95,
-      tags: ["model", "product"], url: 'https://github.com/LayoutXML/Umber-Finch-check'
+      id: 2511,
+      zh: { title: '[arXiv] SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Lea', desc: 'Large language models (LLMs) read Chinese compounds as subword tokens, leaving the relation between ' },
+      ja: { title: '[arXiv] SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Lea', desc: 'Large language models (LLMs) read Chinese compounds as subword tokens, leaving the relation between ' },
+      en: { title: '[arXiv] SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Lea', desc: 'Large language models (LLMs) read Chinese compounds as subword tokens, leaving the relation between ' },
+      source: 'arXiv', time: '14:38', heat: 82,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.45349v1'
     },
     {
-      id: 4000,
-      zh: { title: 'Fraude – Anthropic Wall of Shame', desc: '' },
-      ja: { title: 'Fraude – Anthropic Wall of Shame', desc: '' },
-      en: { title: 'Fraude – Anthropic Wall of Shame', desc: '' },
-      source: 'HN (hdjY28)', time: '20:39', heat: 95,
-      tags: ["model", "product"], url: 'https://edison-land.github.io/fraude/?lang=en'
+      id: 9878,
+      zh: { title: '[arXiv] Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World', desc: 'In multi-hop question answering, an agent must combine facts from different passages to answer a use' },
+      ja: { title: '[arXiv] Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World', desc: 'In multi-hop question answering, an agent must combine facts from different passages to answer a use' },
+      en: { title: '[arXiv] Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World', desc: 'In multi-hop question answering, an agent must combine facts from different passages to answer a use' },
+      source: 'arXiv', time: '14:38', heat: 71,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.45303v1'
     },
     {
-      id: 9107,
-      zh: { title: 'What will enter the public domain in 2027?', desc: '' },
-      ja: { title: 'What will enter the public domain in 2027?', desc: '' },
-      en: { title: 'What will enter the public domain in 2027?', desc: '' },
-      source: 'HN (ChrisArchitect)', time: '19:39', heat: 95,
-      tags: ["model", "product"], url: 'https://publicdomainreview.org/features/entering-the-public-domain/2027/'
+      id: 8131,
+      zh: { title: '[arXiv] There\'s Something Inside Me: Racing Through a Spiking Language Model', desc: 'The idea is a game in which playing changes the weights of a neural network, while the network resis' },
+      ja: { title: '[arXiv] There\'s Something Inside Me: Racing Through a Spiking Language Model', desc: 'The idea is a game in which playing changes the weights of a neural network, while the network resis' },
+      en: { title: '[arXiv] There\'s Something Inside Me: Racing Through a Spiking Language Model', desc: 'The idea is a game in which playing changes the weights of a neural network, while the network resis' },
+      source: 'arXiv', time: '14:38', heat: 82,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.45098v1'
+    },
+    {
+      id: 5409,
+      zh: { title: '[arXiv] FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning', desc: 'Code review is essential for ensuring software quality, which yet usually incurs substantial token c' },
+      ja: { title: '[arXiv] FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning', desc: 'Code review is essential for ensuring software quality, which yet usually incurs substantial token c' },
+      en: { title: '[arXiv] FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning', desc: 'Code review is essential for ensuring software quality, which yet usually incurs substantial token c' },
+      source: 'arXiv', time: '14:38', heat: 74,
+      tags: ["model", "product"], url: 'http://arxiv.org/abs/2612.45092v1'
     },
   ]},
 ];
